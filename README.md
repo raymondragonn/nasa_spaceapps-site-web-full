@@ -16,6 +16,8 @@ Starting point of a team project for the NASA Space Apps Challenge hackathon: a 
 
 Requirements: Python 3.12 and Node.js.
 
+Set the `DJANGO_SECRET_KEY` environment variable before running the server.
+
 ```bash
 python -m venv venv
 source venv/bin/activate
